@@ -1,0 +1,50 @@
+{
+  "name": "Maheshwar",
+  "title": "Full-Stack Developer",
+  "location": "Delhi, India",
+  "email": "2005singhmaheshwar@gmail.com",
+  "summary": "Motivated BCA student (2023–2026) with hands-on experience in building web applications using HTML, CSS, JavaScript, React, Node.js, Express, and MongoDB. Familiar with Python and Data Structures using Java, with a strong interest in creating clean, responsive, and user-friendly interfaces and collaborating on real-world projects.",
+  "skills": {
+    "web_technologies": ["HTML", "CSS", "JavaScript", "Node.js", "Express", "React.js"],
+    "programming_languages": ["Python", "C", "Java", "R"],
+    "tools": ["GitHub", "Visual Studio Code", "npm", "Postman", "MongoDB Atlas", "Firebase(basic)", "Vercel", "IDLE"],
+    "collaboration": ["Problem Solving", "User-Centred Design", "Cross-functional Collaboration", "Communication and Teamwork", "Attention to Detail"]
+  },
+  "projects": [
+    {
+      "name": "Ask Me – Q&A Platform",
+      "technologies": ["MongoDB", "Responsive UI", "Rest API"],
+      "description": "Built a Q&A web platform where users can post and discuss questions",
+      "key_points": ["Implemented REST APIs and MongoDB for persistent data storage", "Designed a responsive UI for quick, simple interactions"]
+    },
+    {
+      "name": "Note Writing Application",
+      "technologies": ["MongoDB", "Rest API", "Responsive UI"],
+      "description": "Created a full-stack notes app to add, edit, update and view notes",
+      "key_points": ["Stored and managed data efficiently using MongoDB"]
+    },
+    {
+      "name": "Seg-Tracker",
+      "technologies": ["Tailwind CSS", "OpenCV", "Python"],
+      "description": "Tracked employee active time and weekly productivity",
+      "key_points": ["Integrated OpenCV for face recognition authentication"]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Computer Application",
+      "school": "SRM University, Delhi NCR",
+      "year": "2026"
+    }
+  ],
+  "achievements": [
+    "Mentor, Data Structures and Algorithms (DSA) Workshop using Java",
+    "Core Member of the University Technology Society, contributing to technical initiatives, events, and community engagement",
+    "Member of the University Cultural Society, performing group dance at university festivals and various cultural events",
+    "Member of the university cricket team representing department in inter-departmental and university-level tournaments"
+  ],
+  "contact": {
+    "email": "Riyanka.uiux@gmail.com",
+    "portfolio_drive": "https://drive.google.com/drive/folders/1SqvWIfx-jNPKVDMtEee7ocQiaD4509b-?usp=sharing"
+  }
+}
